@@ -1,7 +1,7 @@
 ################################################################################
-#    &&&....&&&    % BioMed 2023: Learning R Course in Summer of 2023          #            #
+#    &&&....&&&    % BioMed 2025: Learning R Course in Summer of 2025          #
 #  &&&&&&..&&&&&&  % Teacher: Bo Li, Mingwei Liu                               #
-#  &&&&&&&&&&&&&&  % Date: Aug. 10th, 2023                                      #
+#  &&&&&&&&&&&&&&  % Date: Aug. 10th, 2023                                     #
 #   &&&&&&&&&&&&   %                                                           #
 #     &&&&&&&&     % Environment: R version 4.2.3;                             #
 #       &&&&       % Platform: x86_64-w64-mingw32/x64 (64-bit)                 #

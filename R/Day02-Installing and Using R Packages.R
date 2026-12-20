@@ -1,6 +1,6 @@
 
 ################################################################################
-#    &&&....&&&    % BioMed 2023: Learning R Course in Summer of 2023                       #
+#    &&&....&&&    % BioMed 2025: Learning R Course in Summer of 2025          #
 #  &&&&&&..&&&&&&  % Teacher: Bo Li, Mingwei Liu                               #
 #  &&&&&&&&&&&&&&  % Date: Jul. 20th, 2023                                     #
 #   &&&&&&&&&&&&   %                                                           #

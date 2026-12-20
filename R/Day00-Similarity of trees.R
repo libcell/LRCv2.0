@@ -1,6 +1,6 @@
 
 # ---------------------------------------------------------------------------- #
-# Cophenetic correlation coefficient (CCC)
+# Cophenetic correlation coefficient (CCC) 
 # ---------------------------------------------------------------------------- #
 
 # Assuming you have two dendrograms stored in objects `dendro1` and `dendro2`
